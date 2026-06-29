@@ -1,0 +1,4 @@
+Flask==3.0.0
+gTTS==2.4.0
+google-cloud-texttospeech
+

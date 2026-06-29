@@ -1,0 +1,16 @@
+cd /Users/antonispaterakis/Desktop/experimental/text-to-speech               ┃
+  ./venv/bin/python app.py                                                     ┃
+  (Press Ctrl+C to stop)                                                       ┃
+                                                                               ┃
+  If venv is missing:                                                          ┃
+  python3 -m venv venv                                                         ┃
+  source venv/bin/activate                                                     ┃
+  pip install -r requirements.txt                                              ┃
+  python app.py                                                                ┃
+                                                                               ┃
+  Run detached:                                                                ┃
+  nohup ./venv/bin/python app.py >/dev/null 2>&1 &                             ┃
+                                                                               ┃
+  Optional Flask CLI:                                                          ┃
+  export FLASK_APP=app.py; export FLASK_ENV=development; flask run             ┃
+  --host=127.0.0.1 --port=5001   
